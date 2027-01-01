@@ -80,5 +80,26 @@
       "destination": "/termos",
       "permanent": true
     }
-  ]
+  ],
+  "images": {
+    "sizes": [
+      256,
+      640,
+      1080
+    ],
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "fspqwjrmjjykjpkjxwvb.supabase.co",
+        "pathname": "^/storage/v1/object/public/site-guia/.*$"
+      }
+    ],
+    "minimumCacheTTL": 2592000,
+    "qualities": [
+      75
+    ],
+    "formats": [
+      "image/webp"
+    ]
+  }
 }
